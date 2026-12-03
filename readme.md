@@ -1,6 +1,6 @@
 시뮬레이터 SETUP 절차
 
-<img width="1324" height="905" alt="image" src="https://github.com/user-attachments/assets/d73d71a7-9948-4910-b365-0593f95ad89a" />
+<img width="662" height="452" alt="image" src="https://github.com/user-attachments/assets/d73d71a7-9948-4910-b365-0593f95ad89a" />
 
 [ubuntu PC - 시뮬레이터 가동]
 1. ubuntu 시스템 준비
@@ -22,7 +22,7 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-<img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/8322f132-11cc-4c0b-a458-2d30100dd42d" />
+<img width="950" height="515" alt="image" src="https://github.com/user-attachments/assets/8322f132-11cc-4c0b-a458-2d30100dd42d" />
 
 [로봇 직접 제어 PC - Python 프로그램 구동]
 1. RBY1 SDK 설치
