@@ -19,6 +19,8 @@
 4. 시뮬레이터 실행 (지금 쓰는 M 모델 이미지)
    sudo docker run --rm -it --name rby1-sim -e DISPLAY=$DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix -p 50051:50051 rainbowroboticsofficial/rby1-sim:0.10.6-m_v1.3
 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 <img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/8322f132-11cc-4c0b-a458-2d30100dd42d" />
 
